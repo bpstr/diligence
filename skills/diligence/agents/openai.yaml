@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diligence"
+  short_description: "Follow constraints, resolve blockers, and verify outcomes"
+  default_prompt: "Use $diligence to complete this task, check the result, and flag any remaining blockers."
